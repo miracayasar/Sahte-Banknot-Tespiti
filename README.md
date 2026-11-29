@@ -159,6 +159,7 @@ Proje kapsamında tamamlanan çalışmalar, ilgili kaynak kodları, analiz sonu�
 | **6. Hafta – Keşifsel Veri Analizi (EDA)** | UCI Banknote Authentication veri setindeki 1.372 kaydın incelenmesi, temel istatistiklerin hesaplanması ve grafiklerle görselleştirilmesi. | [GitHub'da Görüntüle](notebooks/01_veri_kesfi/Hafta6_Ogrenci_Proje_Veri_Analizi_Sablonu.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/01_veri_kesfi/Hafta6_Ogrenci_Proje_Veri_Analizi_Sablonu.ipynb) · [Veri Keşfi Dokümantasyonu](notebooks/01_veri_kesfi/README.md) |
 | **Ara Rapor – Vize Dönemi** | Vize dönemine kadar gerçekleştirilen çalışmaların, proje tasarımının ve mevcut ilerlemenin belgelenmesi. | [Ara Rapor](docs/raporlar/Ara_Rapor.docx) |
 | **Veri Hazırlama ve Ön İşleme** | 24 tekrarlanan kaydın kaldırılması, ortak eğitim-test kümelerinin oluşturulması, veri sızıntısı önlenerek standardizasyon uygulanması ve yeniden kullanılabilir Python modülünün geliştirilmesi. | [GitHub'da Görüntüle](notebooks/02_veri_on_isleme/On_Isleme.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/02_veri_on_isleme/On_Isleme.ipynb) · [Dokümantasyon](notebooks/02_veri_on_isleme/README.md) · [Python Modülü](src/Preprocessing.py) · [Modül Kullanım Rehberi](src/README.md) |
+| **Lojistik Regresyon Modelinin Geliştirilmesi** | Standartlaştırılmış eğitim verileri (`1.078` örnek) kullanılarak Lojistik Regresyon modelinin oluşturulması, `lbfgs` çözücüsü ile 11 iterasyonda eğitilmesi, örnek tahmin mekanizmasının doğrulanması ve yeniden kullanılabilir Python modülünün geliştirilmesi . | [GitHub'da Görüntüle](notebooks/03_model_egitimi/Lojistik_Regresyon.ipynb) • [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/03_model_egitimi/Lojistik_Regresyon.ipynb) • [Dokümantasyon](notebooks/03_model_egitimi/README.md) • [Python Modülü](src/LogisticRegressionModel.py) • [Modül Kullanım Rehberi](src/README.md) |
 ---
 
 
@@ -189,7 +190,7 @@ Proje kapsamında veri analizi, model geliştirme, yazılım tasarımı, sürüm
 | **pandas** | Veri setinin okunması, düzenlenmesi ve istatistiksel analizi | Kullanılıyor |
 | **Matplotlib** | Veri analizinin grafiklerle görselleştirilmesi | Kullanılıyor |
 | **NumPy** | Sayısal işlemler ve veri bütünlüğünün doğrulanması | Kullanılıyor |
-| **Scikit-learn** | Eğitim-test ayrımı ve özelliklerin standardizasyonu | Kullanılıyor |
+| Scikit-learn | Eğitim-test ayrımı, özellik standardizasyonu ve Lojistik Regresyon model eğitimi | Kullanılıyor |
 | **Streamlit** | Eğitilmiş model için web tabanlı kullanıcı arayüzü geliştirilmesi | Planlanıyor |
 
 

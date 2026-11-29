@@ -5,7 +5,7 @@ Bu klasör, ortak veri ön işleme modülü (`src/Preprocessing.py`) üzerinden 
 ## Dosyalar
 
 * **`Lojistik_Regresyon.ipynb`:** Standartlaştırılmış eğitim verileri (`X_train_scaled`) kullanılarak Lojistik Regresyon modelinin oluşturulması, eğitilmesi, parametrelerinin incelenmesi ve örnek tahmin mekanizmasının doğrulanması adımlarını içerir (`Issue #5`).
-* **`Karar_Agaci.ipynb`:** Ham ölçekli eğitim verileri (`X_train`) kullanılarak Karar Ağacı sınıflandırıcısının geliştirilmesi ve doğrulanması adımlarını içerir (`Issue #6`).
+
 
 ## Çalıştırma Talimatları
 

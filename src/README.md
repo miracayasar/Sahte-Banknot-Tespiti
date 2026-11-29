@@ -11,12 +11,12 @@ Bu klasör, Sahte Banknot Tespiti projesinde kullanılan yeniden kullanılabilir
 
 ## Veri Ön İşleme Modülünün Kullanımı
 
-Google Colab çalışma ortamına `Preprocessing.py` dosyasını ve orijinal UCI veri setinin ZIP arşivini yükleyin.
+Google Colab çalışma ortamına `Preprocessing.py` dosyasını ve orijinal UCI veri setinin `data_banknote_authentication.txt` dosyasını yükleyin.
 
 ```python
 from Preprocessing import veri_hazirla
 
-veriler = veri_hazirla("banknote+authentication.zip")
+veriler = veri_hazirla("data_banknote_authentication.txt")
 ```
 
 ### Model Eğitiminde Kullanılacak Değişkenler

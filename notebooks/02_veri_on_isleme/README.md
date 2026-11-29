@@ -105,9 +105,9 @@ Her iki model aynı eğitim ve test kayıtlarını kullanacaktır.
 
 ## 💻 8. Çalıştırma Talimatları
 
-1. UCI Banknote Authentication veri setini ZIP biçiminde indirin.
+1. UCI Banknote Authentication veri setinin `data_banknote_authentication.txt` dosyasını temin edin.
 2. Veri ön işleme notebook'unu Google Colab üzerinde açın.
-3. İlk kod hücresini çalıştırarak ZIP dosyasını yükleyin.
+3. İlk kod hücresini çalıştırarak TXT veri dosyasını yükleyin.
 4. Tüm kod hücrelerini sırasıyla çalıştırın.
 5. Son teknik kontrollerin başarılı olduğunu doğrulayın.
 

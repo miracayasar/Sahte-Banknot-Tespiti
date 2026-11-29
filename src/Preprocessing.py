@@ -17,7 +17,7 @@ SUTUNLAR = OZELLIKLER + ["class"]
 
 
 def veri_hazirla(dosya_adi):
-   """UCI TXT dosyasını okuyup iki model için ortak verileri döndürür.
+    """UCI TXT dosyasını okuyup iki model için ortak verileri döndürür.
 
     Lojistik Regresyon: X_train_scaled, X_test_scaled.
     Karar Ağacı: X_train, X_test.
@@ -25,7 +25,7 @@ def veri_hazirla(dosya_adi):
     scaler: yeni girdilere eğitimden öğrenilen dönüşümü uygulamak için.
     """
     # 1. Veri okuma ve temizleme
-   veri = pd.read_csv(dosya_adi, header=None)
+    veri = pd.read_csv(dosya_adi, header=None)
     if veri.shape[1] != len(SUTUNLAR):
         raise ValueError("Veri seti tam olarak beş sütun içermelidir.")
     veri.columns = SUTUNLAR

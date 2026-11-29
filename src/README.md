@@ -7,7 +7,7 @@ Bu klasör, Sahte Banknot Tespiti projesinde kullanılan yeniden kullanılabilir
 | Dosya | Açıklama |
 |---|---|
 | [`Preprocessing.py`](Preprocessing.py) | Veri temizleme, eğitim-test ayrımı, standardizasyon ve veri bütünlüğü kontrolleri |
-| [`LogisticRegressionModel.py`](LogisticRegressionModel.py) | Lojistik Regresyon modelinin oluşturulması, eğitilmesi ve örnek tahmin doğrulaması (`Issue #5`) |
+| [`LogisticRegressionModel.py`](LogisticRegressionModel.py) | Lojistik Regresyon modelinin oluşturulması, eğitilmesi ve örnek tahmin doğrulaması |
 
 ## Veri Ön İşleme Modülünün Kullanımı
 

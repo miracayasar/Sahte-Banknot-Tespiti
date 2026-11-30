@@ -147,19 +147,22 @@ Proje kapsamında iki modelin aynı eğitim ve test verileriyle karşılaştır�
 
 
 
-## 📊 6. Haftalık Çalışmalar ve İlerleme
 
-### 📂 Gerçekleştirilen Çalışmalar
+## 📊 6. Gerçekleştirilen Çalışmalar
 
-Proje kapsamında tamamlanan çalışmalar, ilgili kaynak kodları, analiz sonuçları ve teknik açıklamalarla birlikte GitHub deposunda düzenli olarak saklanmaktadır.
+Proje kapsamında tamamlanan çalışmalar; tasarım belgeleri, veri analizleri, kaynak kodları ve teknik dokümantasyon ile birlikte aşağıda sunulmaktadır.
 
-| Çalışma | Kapsam | Dosyalar |
+| Çalışma | Kapsam | İlgili Dosyalar |
 |---|---|---|
-| **5. Hafta – UML ve Tasarım** | Use Case, Activity ve Class diyagramlarının hazırlanması; sistemin yapısının ve işleyişinin modellenmesi. | [Use Case Diyagramı](docs/uml/png/use_case.png) · [Activity Diyagramı](docs/uml/png/activity%20diagram.png) · [Class Diyagramı](docs/uml/png/class_diagram_updated.drawio.png) · [UML Tasarım Raporu](docs/raporlar/UML_Tasarim_Raporu.pdf) |
-| **6. Hafta – Keşifsel Veri Analizi (EDA)** | UCI Banknote Authentication veri setindeki 1.372 kaydın incelenmesi, temel istatistiklerin hesaplanması ve grafiklerle görselleştirilmesi. | [GitHub'da Görüntüle](notebooks/01_veri_kesfi/Hafta6_Ogrenci_Proje_Veri_Analizi_Sablonu.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/01_veri_kesfi/Hafta6_Ogrenci_Proje_Veri_Analizi_Sablonu.ipynb) · [Veri Keşfi Dokümantasyonu](notebooks/01_veri_kesfi/README.md) |
-| **Ara Rapor – Vize Dönemi** | Vize dönemine kadar gerçekleştirilen çalışmaların, proje tasarımının ve mevcut ilerlemenin belgelenmesi. | [Ara Rapor](docs/raporlar/Ara_Rapor.docx) |
-| **Veri Hazırlama ve Ön İşleme** | 24 tekrarlanan kaydın kaldırılması, ortak eğitim-test kümelerinin oluşturulması, veri sızıntısı önlenerek standardizasyon uygulanması ve yeniden kullanılabilir Python modülünün geliştirilmesi. | [GitHub'da Görüntüle](notebooks/02_veri_on_isleme/On_Isleme.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/02_veri_on_isleme/On_Isleme.ipynb) · [Dokümantasyon](notebooks/02_veri_on_isleme/README.md) · [Python Modülü](src/Preprocessing.py) · [Modül Kullanım Rehberi](src/README.md) |
-| **Lojistik Regresyon Modelinin Geliştirilmesi** | Standartlaştırılmış eğitim verileri (`1.078` örnek) kullanılarak Lojistik Regresyon modelinin oluşturulması, `lbfgs` çözücüsü ile 11 iterasyonda eğitilmesi, örnek tahmin mekanizmasının doğrulanması ve yeniden kullanılabilir Python modülünün geliştirilmesi . | [GitHub'da Görüntüle](notebooks/03_model_egitimi/Lojistik_Regresyon.ipynb) • [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/03_model_egitimi/Lojistik_Regresyon.ipynb) • [Dokümantasyon](notebooks/03_model_egitimi/README.md) • [Python Modülü](src/LogisticRegressionModel.py) • [Modül Kullanım Rehberi](src/README.md) |
+| **UML ve Sistem Tasarımı** | Sistemin işlevsel, yapısal ve davranışsal özelliklerinin Use Case, Activity ve Class diyagramlarıyla modellenmesi. | [Use Case Diyagramı](docs/uml/png/use_case.png) · [Activity Diyagramı](docs/uml/png/activity%20diagram.png) · [Class Diyagramı](docs/uml/png/class_diagram_updated.drawio.png) · [UML Tasarım Raporu](docs/raporlar/UML_Tasarim_Raporu.pdf) |
+| **Keşifsel Veri Analizi (EDA)** | Veri setindeki 1.372 kaydın incelenmesi, veri kalitesinin değerlendirilmesi, temel istatistiklerin hesaplanması ve grafiklerle görselleştirilmesi. | [Notebook](notebooks/01_veri_kesfi/Hafta6_Ogrenci_Proje_Veri_Analizi_Sablonu.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/01_veri_kesfi/Hafta6_Ogrenci_Proje_Veri_Analizi_Sablonu.ipynb) · [Dokümantasyon](notebooks/01_veri_kesfi/README.md) |
+| **Ara Rapor** | Vize dönemine kadar gerçekleştirilen araştırma, tasarım ve geliştirme çalışmalarının belgelenmesi. | [Ara Rapor](docs/raporlar/Ara_Rapor.docx) |
+| **Veri Hazırlama ve Ön İşleme** | Tekrarlanan 24 kaydın kaldırılması, 1.348 temiz kaydın eğitim ve test kümelerine ayrılması, standardizasyon ve ortak veri hazırlama modülünün geliştirilmesi. | [Notebook](notebooks/02_veri_on_isleme/On_Isleme.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/02_veri_on_isleme/On_Isleme.ipynb) · [Dokümantasyon](notebooks/02_veri_on_isleme/README.md) · [Python Modülü](src/Preprocessing.py) |
+| **Lojistik Regresyon Modelinin Geliştirilmesi** | Modelin 1.078 ölçeklendirilmiş eğitim kaydıyla eğitilmesi, tahmin mekanizmasının doğrulanması ve yeniden kullanılabilir Python modülünün geliştirilmesi. | [Notebook](notebooks/03_model_egitimi/Lojistik_Regresyon.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/03_model_egitimi/Lojistik_Regresyon.ipynb) · [Dokümantasyon](notebooks/03_model_egitimi/README.md) · [Python Modülü](src/LogisticRegressionModel.py) |
+
+**Kaynak Kod Dokümantasyonu:** Python modüllerinin görevleri, fonksiyonları ve kullanım örnekleri için [Kaynak Kodlar](src/README.md) bölümünü inceleyebilirsiniz.
+
+
 ---
 
 
@@ -207,13 +210,15 @@ Proje kapsamında veri analizi, model geliştirme, yazılım tasarımı, sürüm
 
 Proje, üç kişilik ekip tarafından yürütülmektedir. Görevler; veri hazırlama, model geliştirme, performans değerlendirme, arayüz geliştirme, proje yönetimi ve dokümantasyon alanlarında paylaştırılmıştır.
 
+
 ### 📋 Genel Görev Dağılımı
 
-| Ekip Üyesi | Görev ve Sorumluluklar |
-|---|---|
-| **Miraç Ahmet Yaşar** | GitHub deposunun genel yönetimi, dosya ve sürüm organizasyonu, Karar Ağacı modelinin geliştirilmesi ve performansının ölçülmesi, isteğe bağlı Streamlit kullanıcı arayüzünün veya alternatif CLI uygulamasının geliştirilmesi, sunumların hazırlanması ve gerçekleştirilmesi. |
-| **İbrahim Alo** | Veri hazırlama ve ön işleme, Lojistik Regresyon modelinin geliştirilmesi ve performansının ölçülmesi, sunumların hazırlanması ve gerçekleştirilmesi. |
-| **Muhammet Buğra Ahat** | Projenin raporlama ve dokümantasyon süreçlerinin yürütülmesi, teknik çalışmaların belgelenmesi, ara raporun hazırlanması, model performanslarının karşılaştırmalı grafikler ve tablolarla görselleştirilmesi ve nihai teknik raporun hazırlanması. |
+| Ekip Üyesi | GitHub | Görev ve Sorumluluklar |
+|---|---|---|
+| **Miraç Ahmet Yaşar** | [@miracayasar](https://github.com/miracayasar) | GitHub deposunun genel yönetimi, dosya ve sürüm organizasyonu, Karar Ağacı modelinin geliştirilmesi ve performansının ölçülmesi, isteğe bağlı Streamlit kullanıcı arayüzünün veya alternatif CLI uygulamasının geliştirilmesi, sunumların hazırlanması ve gerçekleştirilmesi. |
+| **İbrahim Alo** | [@ibrahimalo999](https://github.com/ibrahimalo999) | Veri hazırlama ve ön işleme, Lojistik Regresyon modelinin geliştirilmesi ve performansının ölçülmesi, sunumların hazırlanması ve gerçekleştirilmesi. |
+| **Muhammet Buğra Ahat** | [@bugrahat](https://github.com/bugrahat) | Projenin raporlama ve dokümantasyon süreçlerinin yürütülmesi, teknik çalışmaların belgelenmesi, ara raporun hazırlanması, model performanslarının karşılaştırmalı grafikler ve tablolarla görselleştirilmesi ve nihai teknik raporun hazırlanması. |
+
 
 
 

@@ -159,12 +159,13 @@ Proje kapsamında tamamlanan çalışmalar; tasarım belgeleri, veri analizleri,
 | **Ara Rapor** | Vize dönemine kadar gerçekleştirilen araştırma, tasarım ve geliştirme çalışmalarının belgelenmesi. | [Ara Rapor](docs/raporlar/Ara_Rapor.docx) |
 | **Veri Hazırlama ve Ön İşleme** | Tekrarlanan 24 kaydın kaldırılması, 1.348 temiz kaydın eğitim ve test kümelerine ayrılması, standardizasyon ve ortak veri hazırlama modülünün geliştirilmesi. | [Notebook](notebooks/02_veri_on_isleme/On_Isleme.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/02_veri_on_isleme/On_Isleme.ipynb) · [Dokümantasyon](notebooks/02_veri_on_isleme/README.md) · [Python Modülü](src/Preprocessing.py) |
 | **Lojistik Regresyon Modelinin Geliştirilmesi** | Modelin 1.078 ölçeklendirilmiş eğitim kaydıyla eğitilmesi, tahmin mekanizmasının doğrulanması ve yeniden kullanılabilir Python modülünün geliştirilmesi. | [Notebook](notebooks/03_model_egitimi/Lojistik_Regresyon.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/03_model_egitimi/Lojistik_Regresyon.ipynb) · [Dokümantasyon](notebooks/03_model_egitimi/README.md) · [Python Modülü](src/LogisticRegressionModel.py) |
+| **Lojistik Regresyon Modelinin Test Edilmesi** | Modelin ortak test kümesindeki 270 kayıt üzerinde sınanması, ham test sonuçlarının kaydedilmesi ve yeniden kullanılabilir ortak test modülünün geliştirilmesi. | [Notebook](notebooks/04_model_testi/Lojistik_Regresyon_Test.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/04_model_testi/Lojistik_Regresyon_Test.ipynb) · [Dokümantasyon](notebooks/04_model_testi/README.md) · [Python Modülü](src/ModelTesting.py) · [Ham Sonuçlar](outputs/model_testi/lojistik_regresyon/) |
 
 **Kaynak Kod Dokümantasyonu:** Python modüllerinin görevleri, fonksiyonları ve kullanım örnekleri için [Kaynak Kodlar](src/README.md) bölümünü inceleyebilirsiniz.
 
+**Deney Çıktıları:** Model testi ve performans analizi sonucunda elde edilen dosyalar için [Deney Çıktıları](outputs/README.md) bölümünü inceleyebilirsiniz.
 
 ---
-
 
 
 

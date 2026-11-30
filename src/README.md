@@ -1,17 +1,34 @@
+
 # Kaynak Kodlar (Source Code)
 
-Bu klasör, Sahte Banknot Tespiti projesinde kullanılan yeniden kullanılabilir Python modüllerini içermektedir.
+Bu klasör, Sahte Banknot Tespiti projesinde geliştirilen yeniden kullanılabilir Python modüllerini içermektedir.
 
-## Mevcut Modüller
+## 1. Veri Ön İşleme Modülü
 
-| Dosya | Açıklama |
+**Dosya:** [`Preprocessing.py`](Preprocessing.py)
+
+Veri temizleme, eğitim-test ayrımı, standardizasyon ve veri bütünlüğü kontrollerini gerçekleştirir. Her iki model için ortak veri hazırlama altyapısını sağlar.
+
+### Fonksiyonlar
+
+| Fonksiyon | Açıklama |
 |---|---|
-| [`Preprocessing.py`](Preprocessing.py) | Veri temizleme, eğitim-test ayrımı, standardizasyon ve veri bütünlüğü kontrolleri |
-| [`LogisticRegressionModel.py`](LogisticRegressionModel.py) | Lojistik Regresyon modelinin oluşturulması, eğitilmesi ve örnek tahmin doğrulaması |
+| `veri_hazirla()` | Veri setini işler ve model geliştirmede kullanılacak verileri döndürür. |
 
-## Veri Ön İşleme Modülünün Kullanımı
+### Döndürülen Veriler
 
-Google Colab çalışma ortamına `Preprocessing.py` dosyasını ve orijinal UCI veri setinin `data_banknote_authentication.txt` dosyasını yükleyin.
+| Veri | Lojistik Regresyon | Karar Ağacı |
+|---|---|---|
+| Eğitim girdileri | `X_train_scaled` | `X_train` |
+| Test girdileri | `X_test_scaled` | `X_test` |
+| Eğitim etiketleri | `y_train` | `y_train` |
+| Test etiketleri | `y_test` | `y_test` |
+
+Modül ayrıca `scaler` ve `temiz_veri` nesnelerini döndürür.
+
+### Kullanım
+
+Google Colab ortamına `Preprocessing.py` ve `data_banknote_authentication.txt` dosyalarını yükleyerek aşağıdaki kodu çalıştırabilirsiniz.
 
 ```python
 from Preprocessing import veri_hazirla
@@ -19,29 +36,39 @@ from Preprocessing import veri_hazirla
 veriler = veri_hazirla("data_banknote_authentication.txt")
 ```
 
-### Model Eğitiminde Kullanılacak Değişkenler
+## 2. Lojistik Regresyon Modülü
 
-| Veri | Lojistik Regresyon | Karar Ağacı |
-|---|---|---|
-| Eğitim girdileri | `veriler["X_train_scaled"]` | `veriler["X_train"]` |
-| Test girdileri | `veriler["X_test_scaled"]` | `veriler["X_test"]` |
-| Eğitim etiketleri | `veriler["y_train"]` | `veriler["y_train"]` |
-| Test etiketleri | `veriler["y_test"]` | `veriler["y_test"]` |
+**Dosya:** [`LogisticRegressionModel.py`](LogisticRegressionModel.py)
 
-Modül, orijinal veri setiyle Google Colab ortamında başarıyla test edilmiştir.
+Ortak ön işleme modülünü kullanarak Lojistik Regresyon modelini oluşturur, ölçeklendirilmiş eğitim verileriyle eğitir ve tahmin mekanizmasını doğrular.
 
-## Lojistik Regresyon Modülünün Kullanımı
+### Fonksiyonlar
 
-Çalışma ortamına `Preprocessing.py`, `LogisticRegressionModel.py` ve `data_banknote_authentication.txt` dosyalarını yükleyin.
+| Fonksiyon | Açıklama |
+|---|---|
+| `model_olustur()` | Belirlenen hiperparametrelerle modeli oluşturur. |
+| `lojistik_regresyon_egit()` | Veriyi hazırlar, modeli eğitir ve eğitim sonuçlarını döndürür. |
+| `tahmin_et()` | Ölçeklendirilmiş girdiler üzerinden sınıf tahmini üretir. |
+
+### Kullanım
+
+Google Colab ortamına `Preprocessing.py`, `LogisticRegressionModel.py` ve `data_banknote_authentication.txt` dosyalarını yükleyerek aşağıdaki kodu çalıştırabilirsiniz.
 
 ```python
 from LogisticRegressionModel import lojistik_regresyon_egit, tahmin_et
 
-model, veriler, ozet = lojistik_regresyon_egit("data_banknote_authentication.txt")
+model, veriler, ozet = lojistik_regresyon_egit(
+    "data_banknote_authentication.txt"
+)
+
 ornek_tahminler = tahmin_et(model, veriler["X_train_scaled"][:5])
+
+print(ornek_tahminler)
 ```
 
-Modül, `Preprocessing.py` üzerinden alınan ölçeklendirilmiş eğitim verisiyle Google Colab ortamında başarıyla test edilmiştir.
+Fonksiyon; eğitilmiş modeli (`model`), hazırlanmış verileri (`veriler`) ve eğitim özetini (`ozet`) döndürür.
+
+Örnek tahminler, modelin tahmin mekanizmasını doğrulamak amacıyla üretilir ve nihai performans sonucunu temsil etmez.
 
 ## İlgili Dokümantasyon
 

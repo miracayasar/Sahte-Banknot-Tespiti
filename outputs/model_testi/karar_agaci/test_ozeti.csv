@@ -1,0 +1,15 @@
+﻿bilgi,deger
+Ham veri sayısı,1372
+Temiz veri sayısı,1348
+Eğitim kayıt sayısı,1078
+Eğitim sınıf 0,590
+Eğitim sınıf 1,488
+Test kayıt sayısı,270
+Test sınıf 0,148
+Test sınıf 1,122
+Toplam doğru tahmin,270
+Toplam yanlış tahmin,0
+Gerçek 0 - Tahmin 0,148
+Gerçek 0 - Tahmin 1,0
+Gerçek 1 - Tahmin 0,0
+Gerçek 1 - Tahmin 1,122

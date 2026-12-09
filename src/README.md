@@ -70,7 +70,39 @@ Eğitim fonksiyonu; eğitilmiş modeli (`model`), hazırlanmış verileri (`veri
 
 Örnek tahminler, modelin tahmin mekanizmasını doğrulamak amacıyla üretilir ve nihai performans sonucunu temsil etmez.
 
-## 3. Ortak Model Testi Modülü
+## 3. Karar Ağacı Modülü
+
+**Dosya:** [`DecisionTreeModel.py`](DecisionTreeModel.py)
+
+Ortak ön işleme modülünü kullanarak Karar Ağacı modelini oluşturur, ölçeklendirilmemiş eğitim verileriyle eğitir ve tahmin mekanizmasını doğrular. Hiperparametreler (`criterion`, `max_depth`, `min_samples_leaf`) yalnızca eğitim kümesi içinde 5 katlı çapraz doğrulama ile seçilir; test kümesi kullanılmaz.
+
+### Fonksiyonlar
+
+| Fonksiyon | Açıklama |
+|---|---|
+| `model_olustur()` | `random_state=42` ile Karar Ağacı modelini oluşturur. |
+| `karar_agaci_egit()` | Veriyi hazırlar, parametreleri çapraz doğrulama ile seçer, modeli eğitir ve eğitim özetini döndürür. |
+| `tahmin_et()` | Ölçeklendirilmemiş girdiler üzerinden sınıf tahmini üretir. |
+
+### Kullanım
+
+Google Colab ortamına `Preprocessing.py`, `DecisionTreeModel.py` ve `data_banknote_authentication.txt` dosyalarını yükleyerek aşağıdaki kodu çalıştırabilirsiniz.
+
+```python
+from DecisionTreeModel import karar_agaci_egit, tahmin_et
+
+model, veriler, ozet = karar_agaci_egit(
+    "data_banknote_authentication.txt"
+)
+
+ornek_tahminler = tahmin_et(model, veriler["X_train"].iloc[:5])
+
+print(ornek_tahminler)
+```
+
+Örnek tahminler, modelin tahmin mekanizmasını doğrulamak amacıyla üretilir ve nihai performans sonucunu temsil etmez.
+
+## 4. Ortak Model Testi Modülü
 
 **Dosya:** [`ModelTesting.py`](ModelTesting.py)
 

@@ -9,7 +9,7 @@ Lojistik Regresyon ve Karar Ağacı modelleri, banknot görüntülerinden çıka
 
 Uygulama, Streamlit Community Cloud üzerinden herhangi bir kurulum gerektirmeden kullanılabilir.
 
-**[Canlı Demoyu Aç](https://ibrahimalo999-sahte-banknot-tespiti-appapp-76en0u.streamlit.app/)**
+**[Canlı Demoyu Aç](https://sahte-banknot-tespiti.streamlit.app/)**
 
 Uygulamanın özellikleri ve kullanım adımları için [Uygulama Rehberi](app/README.md) bölümünü inceleyebilirsiniz.
 

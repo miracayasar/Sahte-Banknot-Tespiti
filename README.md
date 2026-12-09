@@ -162,6 +162,7 @@ Proje kapsamında tamamlanan çalışmalar; tasarım belgeleri, veri analizleri,
 | **Lojistik Regresyon Modelinin Test Edilmesi** | Modelin ortak test kümesindeki 270 kayıt üzerinde sınanması, ham test sonuçlarının kaydedilmesi ve yeniden kullanılabilir ortak test modülünün geliştirilmesi. | [Notebook](notebooks/04_model_testi/Lojistik_Regresyon_Test.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/04_model_testi/Lojistik_Regresyon_Test.ipynb) · [Dokümantasyon](notebooks/04_model_testi/README.md) · [Python Modülü](src/ModelTesting.py) · [Ham Sonuçlar](outputs/model_testi/lojistik_regresyon/) |
 | **Karar Ağacı Modelinin Geliştirilmesi** | Modelin 1.078 eğitim kaydıyla eğitilmesi, hiperparametrelerin eğitim kümesi içinde çapraz doğrulama ile seçilmesi, ağaç kurallarının incelenmesi ve yeniden kullanılabilir Python modülünün geliştirilmesi. | [Notebook](notebooks/03_model_egitimi/Karar_Agaci.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/03_model_egitimi/Karar_Agaci.ipynb) · [Dokümantasyon](notebooks/03_model_egitimi/README.md) · [Python Modülü](src/DecisionTreeModel.py) |
 | **Karar Ağacı Modelinin Test Edilmesi** | Modelin Lojistik Regresyon ile aynı 270 kayıtlık test kümesinde sınanması ve ham test sonuçlarının kaydedilmesi. | [Notebook](notebooks/04_model_testi/Karar_Agaci_Test.ipynb) · [Colab'da Aç](https://colab.research.google.com/github/miracayasar/Sahte-Banknot-Tespiti/blob/main/notebooks/04_model_testi/Karar_Agaci_Test.ipynb) · [Dokümantasyon](notebooks/04_model_testi/README.md) · [Ham Sonuçlar](outputs/model_testi/karar_agaci/) |
+| **Streamlit Kullanıcı Arayüzü** | Eğitilmiş iki modelin karşılaştırmalı tahmin yaptığı, veri seti, proje ve girdi niteliklerini anlatan çok sayfalı arayüz. | [Uygulama](app/app.py) · [Dokümantasyon](app/README.md) · [Model Kaydetme Modülü](src/ModelKaydet.py) |
 
 **Kaynak Kod Dokümantasyonu:** Python modüllerinin görevleri, fonksiyonları ve kullanım örnekleri için [Kaynak Kodlar](src/README.md) bölümünü inceleyebilirsiniz.
 
@@ -197,7 +198,7 @@ Proje kapsamında veri analizi, model geliştirme, yazılım tasarımı, sürüm
 | **Matplotlib** | Veri analizinin grafiklerle görselleştirilmesi | Kullanılıyor |
 | **NumPy** | Sayısal işlemler ve veri bütünlüğünün doğrulanması | Kullanılıyor |
 | Scikit-learn | Eğitim-test ayrımı, özellik standardizasyonu, Lojistik Regresyon ve Karar Ağacı model eğitimi | Kullanılıyor |
-| **Streamlit** | Eğitilmiş model için web tabanlı kullanıcı arayüzü geliştirilmesi | Planlanıyor |
+| **Streamlit** | Eğitilmiş modeller için web tabanlı kullanıcı arayüzü geliştirilmesi | Kullanılıyor |
 
 
 

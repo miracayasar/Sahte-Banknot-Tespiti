@@ -1,0 +1,108 @@
+{
+  "ozellikler": [
+    "variance",
+    "skewness",
+    "curtosis",
+    "entropy"
+  ],
+  "aralik": {
+    "variance": [
+      -7.0421,
+      6.8248
+    ],
+    "skewness": [
+      -13.7731,
+      12.9516
+    ],
+    "curtosis": [
+      -5.2861,
+      17.9274
+    ],
+    "entropy": [
+      -8.5482,
+      2.4495
+    ]
+  },
+  "sinif_ortalamalari": {
+    "0": {
+      "variance": 2.359,
+      "skewness": 4.308,
+      "curtosis": 0.806,
+      "entropy": -1.104
+    },
+    "1": {
+      "variance": -1.868,
+      "skewness": -0.994,
+      "curtosis": 2.148,
+      "entropy": -1.247
+    }
+  },
+  "temiz_sinif_sayilari": {
+    "0": 738,
+    "1": 610
+  },
+  "ornekler": {
+    "0": {
+      "variance": 5.1302,
+      "skewness": 8.6703,
+      "curtosis": -2.8913,
+      "entropy": -1.5086
+    },
+    "1": {
+      "variance": -6.3364,
+      "skewness": 9.2848,
+      "curtosis": 0.0143,
+      "entropy": -6.7844
+    }
+  },
+  "test_sonuclari": {
+    "lojistik_regresyon": {
+      "Ham veri sayısı": 1372,
+      "Temiz veri sayısı": 1348,
+      "Eğitim kayıt sayısı": 1078,
+      "Eğitim sınıf 0": 590,
+      "Eğitim sınıf 1": 488,
+      "Test kayıt sayısı": 270,
+      "Test sınıf 0": 148,
+      "Test sınıf 1": 122,
+      "Toplam doğru tahmin": 266,
+      "Toplam yanlış tahmin": 4,
+      "Gerçek 0 - Tahmin 0": 144,
+      "Gerçek 0 - Tahmin 1": 4,
+      "Gerçek 1 - Tahmin 0": 0,
+      "Gerçek 1 - Tahmin 1": 122
+    },
+    "karar_agaci": {
+      "Ham veri sayısı": 1372,
+      "Temiz veri sayısı": 1348,
+      "Eğitim kayıt sayısı": 1078,
+      "Eğitim sınıf 0": 590,
+      "Eğitim sınıf 1": 488,
+      "Test kayıt sayısı": 270,
+      "Test sınıf 0": 148,
+      "Test sınıf 1": 122,
+      "Toplam doğru tahmin": 270,
+      "Toplam yanlış tahmin": 0,
+      "Gerçek 0 - Tahmin 0": 148,
+      "Gerçek 0 - Tahmin 1": 0,
+      "Gerçek 1 - Tahmin 0": 0,
+      "Gerçek 1 - Tahmin 1": 122
+    }
+  },
+  "karar_agaci": {
+    "en_iyi_parametreler": {
+      "criterion": "entropy",
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "capraz_dogrulama_dogrulugu": 0.9842,
+    "agac_derinligi": 7,
+    "yaprak_sayisi": 19,
+    "ozellik_onemleri": {
+      "variance": 0.5683,
+      "skewness": 0.2764,
+      "curtosis": 0.1379,
+      "entropy": 0.0173
+    }
+  }
+}

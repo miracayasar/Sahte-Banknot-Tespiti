@@ -5,21 +5,13 @@ Marmara Üniversitesi · Yazılım Mühendisliği Temelleri · 2026–2027 Güz
 
 Lojistik Regresyon ve Karar Ağacı modelleri, banknot görüntülerinden çıkarılmış dört sayısal özelliği kullanarak banknotu gerçek veya sahte olarak sınıflandırır. İki model aynı 270 kayıtta test edildi. Lojistik Regresyon 266, Karar Ağacı 270 kaydı doğru sınıflandırdı. Streamlit arayüzü yayında.
 
-## Uygulamayı deneyin
+## 💻 Uygulamayı Deneyin
 
-**[Canlı demoyu aç](https://ibrahimalo999-sahte-banknot-tespiti-appapp-76en0u.streamlit.app/)**
+Uygulama, Streamlit Community Cloud üzerinden herhangi bir kurulum gerektirmeden kullanılabilir.
 
-1. **Banknot Tahmini** sayfasında **Örnek: gerçek banknot** veya **Örnek: sahte banknot** düğmesine basın. Kendi örneğinizi denemek için dört sayısal değeri elle de girebilirsiniz.
-2. **Tahmin et** düğmesine basın. İki modelin sınıf tahmini ve hesapladığı sahte olma olasılığı yan yana görünür.
-3. Sonucun altındaki **Karar Ağacı bu kararı nasıl verdi?** veya **Lojistik Regresyon bu kararı nasıl verdi?** bölümünü açarak modelin kullandığı kuralları ya da özelliklerin tahmine katkısını inceleyin.
+**[Canlı Demoyu Aç](https://ibrahimalo999-sahte-banknot-tespiti-appapp-76en0u.streamlit.app/)**
 
-**Modellerin ayrıştığı bir örnek.** Aşağıdaki değerleri ekrandaki sırayla girin. Veri setinde bu banknot **gerçek** olarak etiketlenmiştir. Lojistik Regresyon bu kayda **sahte**, Karar Ağacı **gerçek** tahmini verir.
-
-| Variance (Varyans) | Skewness (Çarpıklık) | Curtosis (Basıklık) | Entropy (Entropi) |
-|---:|---:|---:|---:|
-| 0,3798 | 0,7098 | 0,7572 | -0,4444 |
-
-Arayüzü **Miraç Ahmet Yaşar** geliştirdi. **İbrahim Alo** canlı demoyu Streamlit Community Cloud’da yayımladı. Uygulamayı kendi bilgisayarınızda çalıştırmak için [kurulum ve çalıştırma rehberini](app/README.md) kullanabilirsiniz.
+Uygulamanın özellikleri ve kullanım adımları için [Uygulama Rehberi](app/README.md) bölümünü inceleyebilirsiniz.
 
 ## 📌 1. Proje Hakkında
 

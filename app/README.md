@@ -1,31 +1,22 @@
-# Streamlit Arayüzü
+# Sahte Banknot Tespiti · Uygulama Rehberi
 
-Eğitilmiş Lojistik Regresyon ve Karar Ağacı modellerini kullanarak banknotun gerçek mi sahte mi olduğunu tahmin eden basit bir demonstrasyon uygulamasıdır.
+## Canlı demoyu deneyin
 
-## Sayfalar
+[Uygulamayı tarayıcıda aç](https://ibrahimalo999-sahte-banknot-tespiti-appapp-76en0u.streamlit.app/)
+
+Canlı demo kurulum gerektirmez.
+
+1. **Banknot Tahmini** sayfasında **Örnek: gerçek banknot** veya **Örnek: sahte banknot** düğmesine basın. Dört özellik otomatik doldurulur. Kendi örneğiniz için bu değerleri elle de girebilirsiniz.
+2. **Tahmin et** düğmesine basın. Lojistik Regresyon ve Karar Ağacı için tahmin edilen sınıfı ve modelin hesapladığı sahte olma olasılığını yan yana göreceksiniz.
+3. Modellerin kararlarını incelemek için sonuçların altındaki **Karar Ağacı bu kararı nasıl verdi?** veya **Lojistik Regresyon bu kararı nasıl verdi?** bölümünü açın.
+
+Uygulama eğitim amaçlıdır. Girdi olarak banknot görüntüsünden önceden çıkarılmış dört sayısal özelliği kullanır. Fotoğraf yükleme ve fiziksel banknot doğrulama kapsam dışındadır.
+
+## Yan menüdeki sayfalar
 
 | Sayfa | İçerik |
 |---|---|
-| Banknot Tahmini | Dört özelliği girip iki modelin sonucunu yan yana karşılaştırma, olasılıklar, modellerin karar gerekçeleri ve test sonuçları |
-| Veri Seti Bilgisi | Veri setinin kaynağı, boyutu, sınıf dağılımı, ön işleme ve eğitim-test ayrımı |
-| Proje Hakkında | Amaç, araştırma sorusu, yöntemler, literatür, kapsam sınırı ve ekip |
-| Girdi Nitelikleri | Variance, Skewness, Curtosis ve Entropy özelliklerinin açıklaması |
-
-## Çalıştırma
-
-Proje ana klasöründen:
-
-```bash
-pip install -r requirements.txt
-streamlit run app/app.py
-```
-
-Uygulama `models/` klasöründeki dosyaları kullanır. Dosyalar yoksa ya da scikit-learn sürümü uyumsuzsa, `data/` klasörüne `data_banknote_authentication.txt` dosyasını koyup modelleri yeniden oluşturun:
-
-```bash
-python src/ModelKaydet.py
-```
-
-## Kapsam Sınırı
-
-Uygulama banknot fotoğrafı üzerinden tespit yapmaz; yalnızca önceden çıkarılmış dört sayısal özelliği kullanır. Eğitim ve gösterim amaçlıdır, gerçek banknot doğrulaması için kullanılamaz.
+| Banknot Tahmini | Örnek seçimi, iki modelin tahminleri, karar açıklamaları ve test sonuçları |
+| Veri Seti Bilgisi | Verinin kaynağı, sınıf dağılımı, ön işleme ve eğitim-test ayrımı |
+| Proje Hakkında | Araştırma sorusu, yöntemler, literatür, kapsam ve ekip |
+| Girdi Nitelikleri | Varyans, çarpıklık, basıklık ve entropinin açıklamaları |

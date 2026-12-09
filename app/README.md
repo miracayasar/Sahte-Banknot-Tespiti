@@ -2,7 +2,7 @@
 
 ## Canlı demoyu deneyin
 
-[Uygulamayı tarayıcıda aç](https://ibrahimalo999-sahte-banknot-tespiti-appapp-76en0u.streamlit.app/)
+[Uygulamayı tarayıcıda aç](https://sahte-banknot-tespiti.streamlit.app/)
 
 Canlı demo kurulum gerektirmez.
 

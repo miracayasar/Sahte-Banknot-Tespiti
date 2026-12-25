@@ -13,31 +13,47 @@ Uygulama, Streamlit Community Cloud üzerinden herhangi bir kurulum gerektirmede
 
 Uygulamanın özellikleri ve kullanım adımları için [Uygulama Rehberi](app/README.md) bölümünü inceleyebilirsiniz.
 
-## 📌 1. Proje Hakkında
+## 🗂️ 1. Dosya Düzeni
+
+| Klasör / Dosya | İçerik |
+|---|---|
+| [`app/`](app/) | Streamlit arayüzü ve [uygulama rehberi](app/README.md) |
+| [`data/`](data/) | Veri setinin [kaynağı, özellikleri ve lisans bilgileri](data/README.md) |
+| [`docs/`](docs/) | [Ara rapor, UML tasarım raporu ve haftalık raporlar](docs/raporlar/) ile [UML diyagramları](docs/uml/) |
+| [`models/`](models/) | Eğitilmiş Lojistik Regresyon ve Karar Ağacı modelleri ile model bilgileri |
+| [`notebooks/`](notebooks/) | [Veri keşfi](notebooks/01_veri_kesfi/), [ön işleme](notebooks/02_veri_on_isleme/), [model eğitimi](notebooks/03_model_egitimi/) ve [model testi](notebooks/04_model_testi/) için Colab defterleri |
+| [`outputs/`](outputs/) | İki modelin [kayıt bazında tahminleri ve test özetleri](outputs/model_testi/) (CSV) |
+| [`src/`](src/) | Veri hazırlama, model eğitimi, test ve model kaydetme işlemlerinde kullanılan [Python modülleri](src/README.md) |
+| [`tests/`](tests/) | [9 pytest senaryosu](tests/test_banknot.py), [çalıştırma rehberi](tests/README.md), [test bağımlılıkları](tests/requirements-test.txt) ve [HTML test raporu](tests/pytest.html) |
+| [`requirements.txt`](requirements.txt) | Uygulamanın çalışması için gereken Python paketleri |
+| [`.gitignore`](.gitignore) | Git’in izleme dışında bıraktığı dosya ve klasörler |
+| [`README.md`](README.md) | Projenin amacı, yöntemleri, sonuçları ve ilgili dosyalara bağlantılar |
+
+## 📌 2. Proje Hakkında
 
 Bu dönem projesinde ekip, UCI *Banknote Authentication* veri seti üzerinde iki sınıflandırma yöntemini karşılaştırdı. Çalışma, yazılım tasarımı ve keşifsel veri analizinden model eğitimine, ortak test kümesinde değerlendirmeye ve kullanıcı arayüzüne kadar uzanır.
 
-## 🎯 2. Problem Tanımı ve Amaç
+## 🎯 3. Problem Tanımı ve Amaç
 
 **Araştırma sorusu.** Lojistik Regresyon ve Karar Ağacı aynı banknotlar üzerinde nasıl bir sınıflandırma performansı gösteriyor? İki model hangi tür hataları yapıyor?
 
 Bu soruyu incelemek için iki modeli aynı eğitim kayıtlarıyla eğittik. Ardından her test kaydı için tahmini, gerçek sınıf etiketiyle karşılaştırdık. Bu yöntem, bir modelin sahte bir banknotu kaçırdığı durumlarla gerçek bir banknotu sahte olarak işaretlediği durumları ayrı ayrı saymayı sağlar. Çalışma, sınıflandırma yöntemlerini inceleyen öğrenciler, araştırmacılar ve yazılım geliştiricilere yöneliktir.
 
-## 🚀 3. Proje Kapsamı ve Öncelikler
+## 🚀 4. Proje Kapsamı ve Öncelikler
 
 | Öncelik | Çalışma | Durum |
 |---|---|---|
 | Must Have | En az üç akademik çalışmayı karşılaştırmak ve yöntem seçimini gerekçelendirmek | Literatür karşılaştırması ve yöntem seçimi belgelendi. |
 | Must Have | Veri setini edinmek, kaynağını ve lisansını doğrulamak, eksik ve tekrarlanan kayıtları incelemek | Veri incelemesi ve ön işleme tamamlandı. |
 | Must Have | İki modeli eğitmek ve aynı test kümesinde değerlendirmek | Eğitim notebook’ları, kayıt bazında tahminler ve test özetleri depoda. |
-| Must Have | Performans ölçütlerini, karşılaştırmalı grafikleri ve bilimsel değerlendirmeyi nihai raporda sunmak | [Görev #9 açık.](https://github.com/miracayasar/Sahte-Banknot-Tespiti/issues/9) |
-| Should Have | Dört sayısal girdiyle tahmin yapan bir Streamlit arayüzü geliştirmek | Tamamlandı. Arayüz aynı girdide iki modelin sonuçlarını gösteriyor. Komut satırı arayüzü (CLI) başlangıç planındaki yedek seçenekti. |
+| Must Have | Performans ölçütlerini, karşılaştırmalı grafikleri ve bilimsel değerlendirmeyi nihai raporda sunmak | İki modelin doğruluk, kesinlik, duyarlılık ve F1 değerleri karşılaştırıldı. Hata türleri nihai raporda yorumlandı. |
+| Should Have | Dört sayısal girdiyle tahmin yapan bir Streamlit arayüzü geliştirmek | Tamamlandı. Arayüz aynı girdide iki modelin sonuçlarını gösteriyor. |
 
 **Kapsam sınırı.** Uygulama eğitim amaçlıdır ve önceden çıkarılmış dört sayısal özelliği kullanır. Fotoğraf yükleme, kameradan görüntü alma, görüntüden özellik çıkarma ve fiziksel banknot doğrulama proje kapsamı dışındadır.
 
 **Proje yönetimi.** Ekip, çevik geliştirme yaklaşımıyla görevleri veri hazırlama, model geliştirme, test ve raporlama aşamalarına ayırdı. Sorumlular ve kabul kriterleri GitHub Issues üzerinde tanımlandı. Görevlerin ilerleyişi GitHub Projects üzerindeki Kanban panosunda izlendi.
 
-## 📂 4. Kullanılan Veri Seti
+## 📂 5. Kullanılan Veri Seti
 
 UCI *Banknote Authentication* veri seti 1.372 kayıt içerir. Girdiler `variance`, `skewness`, `curtosis` ve `entropy` özellikleridir. Hedef sütunu `class`, projede `0 = gerçek` ve `1 = sahte` olarak kullanılır.
 
@@ -45,7 +61,7 @@ Eksik değer bulunmadı. Tekrarlanan 24 satır çıkarıldıktan sonra kalan 1.3
 
 Dersin teslim kuralı gereği ham veri depoda tutulmaz. Eğitim ve test notebook’larını yeniden çalıştırmak için `data_banknote_authentication.txt` dosyasını [UCI’dan](https://archive.ics.uci.edu/dataset/267/banknote+authentication) indirebilirsiniz. Canlı demo depodaki eğitilmiş modelleri yükler. [Veri seti dokümantasyonu](data/README.md)
 
-## 🧠 5. Seçilen Makine Öğrenmesi Yöntemleri
+## 🧠 6. Seçilen Makine Öğrenmesi Yöntemleri
 
 ### Literatür karşılaştırması
 
@@ -59,7 +75,7 @@ Dersin teslim kuralı gereği ham veri depoda tutulmaz. Eğitim ve test notebook
 
 Lojistik Regresyon, özelliklerin ağırlıklı toplamından bir sınıf olasılığı hesaplar. Karar Ağacı, özellik değerlerini öğrenilmiş eşiklerle karşılaştırır. Aynı kayıtlar üzerinde bu iki yaklaşımın verdiği kararları incelemek ve literatürde bildirilen sonuçlardan hareketle her iki yöntemin de %95 doğruluğu aşacağı hipotezini sınamak için bu modeller seçildi.
 
-## 📊 6. Gerçekleştirilen Çalışmalar
+## 📊 7. Gerçekleştirilen Çalışmalar
 
 ### Ortak test kümesindeki sonuçlar
 
@@ -88,9 +104,9 @@ Her iki model de 122 sahte banknotun tamamını yakaladı. Lojistik Regresyon to
 
 [Ortak test modülü](src/ModelTesting.py) iki modeli de değerlendirebilir. [Kaynak kod rehberi](src/README.md) ve [çıktı rehberi](outputs/README.md), yeniden kullanılabilir modülleri ve kayıtlı test dosyalarını açıklar.
 
-## 🛠️ 7. Kullanılan Araçlar ve Teknolojiler
+## 🛠️ 8. Kullanılan Araçlar ve Teknolojiler
 
-Proje kapsamında veri analizi, model geliştirme, yazılım tasarımı, sürüm yönetimi ve ekip koordinasyonu için çeşitli araçlar ve teknolojiler kullanılmaktadır.
+Proje kapsamında veri analizi, model geliştirme, yazılım tasarımı, sürüm yönetimi ve ekip koordinasyonu için çeşitli araçlar ve teknolojiler kullanıldı.
 
 ### 💻 Uygulamalar ve Platformlar
 
@@ -107,14 +123,14 @@ Proje kapsamında veri analizi, model geliştirme, yazılım tasarımı, sürüm
 
 | Teknoloji | Kullanım Amacı | Durum |
 |---|---|---|
-| **Python** | Veri işleme, makine öğrenmesi ve sınıflandırma uygulamaları | Kullanılıyor |
-| **pandas** | Veri setinin okunması, düzenlenmesi ve istatistiksel analizi | Kullanılıyor |
-| **Matplotlib** | Veri analizinin grafiklerle görselleştirilmesi | Kullanılıyor |
-| **NumPy** | Sayısal işlemler ve veri bütünlüğünün doğrulanması | Kullanılıyor |
-| Scikit-learn | Eğitim-test ayrımı, özellik standardizasyonu, Lojistik Regresyon ve Karar Ağacı model eğitimi | Kullanılıyor |
-| **Streamlit** | Eğitilmiş modeller için web tabanlı kullanıcı arayüzü geliştirilmesi | Kullanılıyor |
+| **Python** | Veri işleme, makine öğrenmesi ve sınıflandırma uygulamaları | Kullanıldı |
+| **pandas** | Veri setinin okunması, düzenlenmesi ve istatistiksel analizi | Kullanıldı |
+| **Matplotlib** | Veri analizinin grafiklerle görselleştirilmesi | Kullanıldı |
+| **NumPy** | Sayısal işlemler ve veri bütünlüğünün doğrulanması | Kullanıldı |
+| Scikit-learn | Eğitim-test ayrımı, özellik standardizasyonu, Lojistik Regresyon ve Karar Ağacı model eğitimi | Kullanıldı |
+| **Streamlit** | Eğitilmiş modeller için web tabanlı kullanıcı arayüzü geliştirilmesi | Kullanıldı |
 
-## 👥 8. Proje Ekibi ve Görev Dağılımı
+## 👥 9. Proje Ekibi ve Görev Dağılımı
 
 | Ekip üyesi | Sorumluluklar |
 |---|---|
@@ -124,7 +140,7 @@ Proje kapsamında veri analizi, model geliştirme, yazılım tasarımı, sürüm
 
 Veri setinin temini, lisans kontrolü, keşifsel veri analizi ve UML diyagramlarının hazırlanması ekibin ortak çalışmalarıdır.
 
-## 📚 9. Kaynakça ve Lisans
+## 📚 10. Kaynakça ve Lisans
 
 1. Rashid, H.-U. (2020). *Performance Analysis of Different Machine Learning Techniques on Banknote Authentication.* 4. Çukurova Uluslararası Bilimsel Araştırmalar Kongresi, Kongre Özet Kitabı, s. 143. [Kongre özet kitabı (PDF)](https://apbseski.mersin.edu.tr/files/fahriozsungur/Scientific_Meetings_017.pdf)
 2. Khairy, R. S., Hussein, A. S. ve AlRikabi, H. T. S. (2021). *The Detection of Counterfeit Banknotes Using Ensemble Learning Techniques of AdaBoost and Voting.* International Journal of Intelligent Engineering and Systems, 14(1), 326–339. [DOI](https://doi.org/10.22266/IJIES2021.0228.31)
